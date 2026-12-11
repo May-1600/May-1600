@@ -1,32 +1,19 @@
 # Mayeul de Charentenay
 
-I build practical AI applications and help people use them in their work. Based in Paris, I work as a Data Product Owner for AI at Orange alongside independent software projects and my ESSEC Global BBA.
+**Data Product Owner IA chez Orange · Évaluation GenAI, agents et déploiement métier · Paris**
 
-At Orange, I have delivered AI training and introduced **300+ employees** to practical AI use with **Live Intelligence**, our internal AI tool. My work includes LLM evaluation, business applications, and AI-assisted development with **Codex and Claude Code**.
+Je pars d’un problème métier, je définis ce qui permettra de juger la réponse de l’IA, puis je teste et je présente l’outil aux équipes qui vont l’utiliser.
 
-## Selected work
+## Trois projets à regarder
 
-### TBES business tools
+| Projet | Mon rôle et ce qui a été livré | À voir |
+| --- | --- | --- |
+| **Orange · Évaluation de LLM sur des usages B2B** | Traduction des besoins commerciaux en critères d’évaluation, comparaison de réponses et restitution des recommandations. Plus de 300 collaborateurs accompagnés dans la prise en main de l’IA. | Détails des travaux internes non publiés. |
+| **TBES · Un point d’accès Claude pour deux CRM** | Recueil des besoins et démonstrations, puis déploiement d’un connecteur pour le CRM commercial et le CRM des appels d’offres. Accès limités aux permissions existantes et guide de prise en main pour les équipes. | Code et données client privés. |
+| **Jarvis Vocal · Agent vocal Python pour macOS** | Projet personnel : reconnaissance vocale, routage des demandes, exécution d’outils et mémoire persistante. Le dépôt décrit les limites de confidentialité et les tests. | [Code et documentation](https://github.com/May-1600/jarvis-vocal) |
 
-Independent work with TBES:
+## Autre projet public
 
-- **Historical price matching:** delivered an AI-assisted workflow to find a relevant historical construction price schedule, assist with price filling, and export an Excel file for human review.
-- **Reliability:** an isolated pilot of the AI-assisted implementation addressed excessive Excel parsing memory use. Measured cold-start peak fell from **8.24 GiB to approximately 316 MiB**; 58 tests passed and useful rows were preserved across 541 comparable files. This result applies to the pilot reader, not the original production reader.
-- **CRM and access:** built business workflows and deployed a CRM pilot with permissions, persistent drafts, and isolated restore checks. Live email integration and business acceptance remain pending.
-
-Client source code and business records are private. These descriptions present project outcomes without publishing client data.
-
-### Public repositories
-
-| Repository | What to look at |
-| --- | --- |
-| [Jarvis Vocal](https://github.com/May-1600/jarvis-vocal) | Python voice agent for macOS: speech recognition, intent routing, tool execution, persistent memory, and privacy boundaries. The public v0.1 baseline documents its test and evaluation setup. |
-| [Edge AI Stack](https://github.com/May-1600/novo-box-stack) | Reusable Docker wiring and example workflows with n8n, Ollama, Qdrant, PostgreSQL, and Next.js. This is a public reference skeleton, distinct from private TBES applications; some examples use cloud services. |
-
-## How I build
-
-I direct AI-assisted development with Codex and Claude Code, starting from customer interviews and business requirements. I validate application behavior against the intended workflows, coordinate feedback and delivery constraints, and distinguish tested prototypes from deployed and user-accepted tools.
-
-**Technologies used in these projects:** Python, TypeScript, React, Next.js, SQL, PostgreSQL, Docker, n8n, Ollama, Qdrant, MCP.
+[**Edge AI Stack**](https://github.com/May-1600/novo-box-stack) : base de référence Docker pour tester des workflows avec n8n, Ollama, Qdrant et PostgreSQL. C’est un exemple public distinct des outils clients ; certains exemples utilisent des services cloud.
 
 [LinkedIn](https://www.linkedin.com/in/mayeul-de-charentenay/) · [Email](mailto:mayeuldecharentenay@gmail.com)
