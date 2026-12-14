@@ -9,8 +9,8 @@ Je pars d’un problème métier, je définis ce qui permettra de juger la répo
 | Projet | Mon rôle et ce qui a été livré | À voir |
 | --- | --- | --- |
 | **Orange · Évaluation de LLM sur des usages B2B** | Traduction des besoins commerciaux en critères d’évaluation, comparaison de réponses et restitution des recommandations. Plus de 300 collaborateurs accompagnés dans la prise en main de l’IA. | Détails des travaux internes non publiés. |
-| **TBES · Un point d’accès Claude pour deux CRM** | Recueil des besoins et démonstrations, puis déploiement d’un connecteur pour le CRM commercial et le CRM des appels d’offres. Accès limités aux permissions existantes et guide de prise en main pour les équipes. | Code et données client privés. |
-| **Jarvis Vocal · Agent vocal Python pour macOS** | Projet personnel : reconnaissance vocale, routage des demandes, exécution d’outils et mémoire persistante. Le dépôt décrit les limites de confidentialité et les tests. | [Code et documentation](https://github.com/May-1600/jarvis-vocal) |
+| **TBES · Outils IA pour les appels d’offres et deux CRM** | Recueil des besoins et démonstrations, puis livraison d’un outil d’aide à la réponse aux appels d’offres (références de prix, export Excel, validation humaine) et d’un connecteur Claude pour le CRM commercial et le CRM des appels d’offres. Accès limités aux permissions existantes et guide de prise en main pour les équipes. | Code et données client privés. |
+| **Agent IA personnel · Hermès** | Assistant auto-hébergé basé sur Hermes Agent, utilisé au quotidien par WhatsApp et au téléphone : tri des mails, agenda, factures et rappels. Actions limitées à une liste fermée, surveillance des pannes et tests automatisés. | Code privé : il touche à mes comptes personnels. |
 
 ## Autre projet public
 
